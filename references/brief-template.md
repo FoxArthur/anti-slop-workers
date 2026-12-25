@@ -29,7 +29,7 @@ Same facts in every design. Do not invent features, slogans, statistics or decor
 
 ## Files per design
 `rounds/D01-short-name/`: one HTML per screen, `design.json`, `idea.md` (at most 10 lines: idea, palette, fonts, how it grows to other screens).
-Render: `node tools/render.mjs D01-short-name`
+Pictures: <the method chosen for this project>
 ```
 
 `design.json`: `{"name": "First steps", "group": "Round 1", "text": "One or two plain sentences for the owner."}`

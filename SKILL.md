@@ -40,7 +40,7 @@ Read `references/design-skill.md` for how to plug one in, combine several, or ma
 
 ## 2. Create the project
 
-Copy `scripts/render.mjs` and `scripts/build-viewer.py` to `<output>/tools/`. They need nothing installed beyond Node, Python and Chrome or Edge. Write `<output>/project.json`:
+Read `references/pictures-and-page.md` and decide how you will take the pictures. Prove it on one test page before the first design, because a wrong page size spoils every score. Write `<output>/project.json`:
 
 ```json
 {"title": "Corner Bakery", "limit": 30, "target": 5, "design_skill": "impeccable", "min_text": 15,
@@ -55,7 +55,7 @@ Copy `scripts/render.mjs` and `scripts/build-viewer.py` to `<output>/tools/`. Th
   reference/            the current design and other source pictures
   rounds/D01-name/      one folder per design
     <screen id>.html + .png   sheet.png   design.json   idea.md   verdict.json   verdict.md
-  tools/
+  tools/                your own helpers, if you write any
 ```
 
 ## 3. Metric
@@ -85,7 +85,7 @@ No subagents available? Do both roles yourself, judge in a separate step from th
 
 ## 6. Show them
 
-Run `python tools/build-viewer.py`. It recalculates every total, leaves out anything over the limit, and builds `approved-designs.html`, one self-contained page. Send or open it. In your message give each design's name, score and look in a few words, and your own pick with the reason. Say that a few points' difference means little and that these are pictures, not a working product.
+Recalculate every total and build `approved-designs.html`, as `references/pictures-and-page.md` describes. Leave out anything over the limit. Send or open the page. In your message give each design's name, score and look in a few words, and your own pick with the reason. Say that a few points' difference means little and that these are pictures, not a working product.
 
 **"Give me more, but calmer / bolder / like X":** a new round with the same metric and limit. Approved designs stay. Write `BRIEF-2.md` holding only what changes, say what the wanted look means *and* its trap (calm turns into stock, bold turns into costume), and let the judge also answer "fits the request: yes / no". No means scrapped, whatever the score. Give each round its own `group` name.
 

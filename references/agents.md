@@ -11,7 +11,7 @@ Fill in the <parts>. Use full paths. Start the designer first; start the judge w
 >
 > An idea comes from what this product does, not from a style name. Decide the layout before the colours.
 >
-> For each design: build, run `node tools/render.mjs <folder>`, open every PNG at full size and fix what you see. Fix everything the renderer reports, or say why it is fine.
+> For each design: build, take the pictures and run the checks <with the helper in `tools/`, or the method you chose> as `<path to pictures-and-page.md>` describes, open every PNG at full size and fix what you see. Fix everything the checks report, or say why it is fine.
 > Write only in your own `rounds/` folders. Do not read verdicts of designs you were not asked to revise, and do not write scores: someone else judges.
 >
 > Report in at most 15 lines: folders, one line per idea, what you could not solve.

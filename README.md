@@ -39,11 +39,7 @@ Pick one of the two, or the skill shows up twice.
 
 ### Requirements
 
-- Chrome or Edge. If yours isn't found, set `CHROME_PATH` to the browser's program file.
-- Node.js 18 or newer
-- Python 3
-
-The scripts install no packages.
+Chrome or Edge, or another browser that Claude can control. The skill is only text and installs nothing.
 
 ## Use it
 
@@ -75,7 +71,7 @@ Change the defaults in the same sentence:
 flowchart TD
     A[Your material and wishes] --> B[Metric adapted and calibrated, brief written]
     B --> C[Designer agent makes designs]
-    C --> D[Script takes pictures and reports flaws]
+    C --> D[Pictures taken and checked for flaws]
     D --> E[Judge agent scores the pictures]
     E -->|Above 30| F[Scrapped]
     F --> C
@@ -124,7 +120,7 @@ You can switch between rounds, or let two skills compete under the same judge.
 The plugin has no server, account, analytics or tracking, and its author receives nothing.
 
 - **What Claude sees:** your material, the designs and their pictures are processed by Claude, like everything else you do in Claude Code. Anthropic's terms and your own Claude settings apply to that.
-- **What runs on your computer:** two small scripts, [`render.mjs`](scripts/render.mjs) and [`build-viewer.py`](scripts/build-viewer.py). They read and write files in the output folder. `render.mjs` opens the designs in your Chrome or Edge with a temporary profile, so it can't see your browsing data, and it blocks that browser from loading anything from the internet. The profile is deleted afterwards.
+- **What runs on your computer:** the plugin contains instructions only, no code. Claude opens the designs in a browser to take pictures, and may write a small helper for that in the output folder. That happens under your normal Claude Code permissions.
 - **What may go online:** Claude itself may look something up or download a free font while it works. That goes through Claude Code's normal tools and permissions. A design skill you plug in has its own rules.
 
 ## What's in here
@@ -138,8 +134,7 @@ The plugin has no server, account, analytics or tracking, and its author receive
 | [`references/design-skill.md`](references/design-skill.md) | How to plug in, combine or make a design skill |
 | [`references/work-out.md`](references/work-out.md) | How the chosen design is worked out |
 | [`.claude-plugin/`](.claude-plugin) | Makes this repo installable as a plugin, and holds its icon |
-| [`scripts/render.mjs`](scripts/render.mjs) | Takes the pictures and reports small text, weak contrast and overflow |
-| [`scripts/build-viewer.py`](scripts/build-viewer.py) | Recalculates the scores and builds the results page |
+| [`references/pictures-and-page.md`](references/pictures-and-page.md) | How the pictures, checks and results page are made |
 
 ## Licence
 

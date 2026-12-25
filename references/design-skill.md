@@ -10,7 +10,7 @@ The design skill decides *how to design*. This process decides *what must be mad
 3. Set `design_skill` in `project.json` and put the name or path in the designer's prompt. Subagents can load an installed skill by name; give a path otherwise.
 4. **Only the designer gets it.** If the judge followed the same skill it would reward obedience to that skill instead of good design.
 
-To change skill between rounds, change those two places. Metric, brief, scores and viewer stay as they are.
+To change skill between rounds, change those two places. Metric, brief, scores and results page stay as they are.
 
 ## Combine or compare
 

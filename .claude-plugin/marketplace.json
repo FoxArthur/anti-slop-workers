@@ -1,0 +1,12 @@
+{
+  "name": "anti-slop-workers",
+  "description": "The anti-slop-workers design plugin",
+  "owner": { "name": "Arthur Vos", "url": "https://github.com/FoxArthur" },
+  "plugins": [
+    {
+      "name": "anti-slop-workers",
+      "source": "./",
+      "description": "A designer agent and an independent judge agent work in rounds until you have several designs that don't look AI-made."
+    }
+  ]
+}

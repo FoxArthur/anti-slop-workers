@@ -8,13 +8,26 @@ It works for websites, apps, dashboards, posters, slides, logos and emails.
 
 ## Install
 
-This command works in PowerShell, macOS and Linux terminals:
+### As a plugin
+
+In Claude Code, run these two commands:
+
+```
+/plugin marketplace add FoxArthur/anti-slop-workers
+/plugin install anti-slop-workers@anti-slop-workers
+```
+
+Start a new session. The command is `/anti-slop-workers:anti-slop-workers`, because plugin commands start with the plugin's name. To update later, run `/plugin marketplace update anti-slop-workers` and then `/plugin update anti-slop-workers@anti-slop-workers`.
+
+### As a skill
+
+This gives you the short command, `/anti-slop-workers`. It works in PowerShell, macOS and Linux terminals:
 
 ```sh
 git clone https://github.com/FoxArthur/anti-slop-workers.git "$HOME/.claude/skills/anti-slop-workers"
 ```
 
-Start a new Claude Code session, and `/anti-slop-workers` is available in every project. To update later:
+Start a new session. To update later:
 
 ```sh
 git -C "$HOME/.claude/skills/anti-slop-workers" pull
@@ -22,13 +35,17 @@ git -C "$HOME/.claude/skills/anti-slop-workers" pull
 
 To use it in one project only, clone it into that project's `.claude/skills/` folder instead.
 
-**You also need:**
+Pick one of the two, or the skill shows up twice.
+
+### Requirements
 
 - Chrome or Edge. If yours isn't found, set `CHROME_PATH` to the browser's program file.
 - Node.js 18 or newer, with npm
 - Python 3
 
 ## Use it
+
+These examples use the short command. With the plugin, type `/anti-slop-workers:anti-slop-workers` instead.
 
 ```
 /anti-slop-workers a website for my bakery
@@ -110,6 +127,7 @@ You can switch between rounds, or let two skills compete under the same judge.
 | [`references/brief-template.md`](references/brief-template.md) | The design brief |
 | [`references/design-skill.md`](references/design-skill.md) | How to plug in, combine or make a design skill |
 | [`references/work-out.md`](references/work-out.md) | How the chosen design is worked out |
+| [`.claude-plugin/`](.claude-plugin) | Makes this repo installable as a plugin |
 | [`scripts/render.mjs`](scripts/render.mjs) | Takes the pictures and reports small text, weak contrast and overflow |
 | [`scripts/build-viewer.py`](scripts/build-viewer.py) | Recalculates the scores and builds the results page |
 

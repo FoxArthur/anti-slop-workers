@@ -40,7 +40,7 @@ Read `references/design-skill.md` for how to plug one in, combine several, or ma
 
 ## 2. Create the project
 
-Copy `scripts/render.mjs`, `scripts/build-viewer.py` and `scripts/package.json` to `<output>/tools/`, and in that folder run `npm install` (it uses the Chrome or Edge already on the computer). Don't leave out `package.json`: without it npm installs into the nearest parent project instead. Write `<output>/project.json`:
+Copy `scripts/render.mjs` and `scripts/build-viewer.py` to `<output>/tools/`. They need nothing installed beyond Node, Python and Chrome or Edge. Write `<output>/project.json`:
 
 ```json
 {"title": "Corner Bakery", "limit": 30, "target": 5, "design_skill": "impeccable", "min_text": 15,

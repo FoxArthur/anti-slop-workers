@@ -1,10 +1,21 @@
 {
   "name": "anti-slop-workers",
   "displayName": "Anti-slop workers",
+  "version": "1.0.0",
   "description": "A designer agent and an independent judge agent work in rounds until you have several designs that don't look AI-made. For websites, apps, posters, slides, logos and emails.",
-  "author": { "name": "Arthur Vos", "url": "https://github.com/FoxArthur" },
+  "icon": "./.claude-plugin/icon.png",
+  "author": {
+    "name": "Arthur Vos",
+    "url": "https://github.com/FoxArthur"
+  },
   "homepage": "https://github.com/FoxArthur/anti-slop-workers",
   "repository": "https://github.com/FoxArthur/anti-slop-workers",
   "license": "MIT",
-  "keywords": ["design", "ui", "ai-slop", "design-review", "agents"]
+  "keywords": [
+    "design",
+    "ui",
+    "ai-slop",
+    "design-review",
+    "agents"
+  ]
 }

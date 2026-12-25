@@ -40,8 +40,10 @@ Pick one of the two, or the skill shows up twice.
 ### Requirements
 
 - Chrome or Edge. If yours isn't found, set `CHROME_PATH` to the browser's program file.
-- Node.js 18 or newer, with npm
+- Node.js 18 or newer
 - Python 3
+
+The scripts install no packages.
 
 ## Use it
 
@@ -117,6 +119,14 @@ The process decides when a design is good enough. A separate design skill decide
 
 You can switch between rounds, or let two skills compete under the same judge.
 
+## Data and privacy
+
+The plugin has no server, account, analytics or tracking, and its author receives nothing.
+
+- **What Claude sees:** your material, the designs and their pictures are processed by Claude, like everything else you do in Claude Code. Anthropic's terms and your own Claude settings apply to that.
+- **What runs on your computer:** two small scripts, [`render.mjs`](scripts/render.mjs) and [`build-viewer.py`](scripts/build-viewer.py). They read and write files in the output folder. `render.mjs` opens the designs in your Chrome or Edge with a temporary profile, so it can't see your browsing data, and it blocks that browser from loading anything from the internet. The profile is deleted afterwards.
+- **What may go online:** Claude itself may look something up or download a free font while it works. That goes through Claude Code's normal tools and permissions. A design skill you plug in has its own rules.
+
 ## What's in here
 
 | File | What it does |
@@ -127,7 +137,7 @@ You can switch between rounds, or let two skills compete under the same judge.
 | [`references/brief-template.md`](references/brief-template.md) | The design brief |
 | [`references/design-skill.md`](references/design-skill.md) | How to plug in, combine or make a design skill |
 | [`references/work-out.md`](references/work-out.md) | How the chosen design is worked out |
-| [`.claude-plugin/`](.claude-plugin) | Makes this repo installable as a plugin |
+| [`.claude-plugin/`](.claude-plugin) | Makes this repo installable as a plugin, and holds its icon |
 | [`scripts/render.mjs`](scripts/render.mjs) | Takes the pictures and reports small text, weak contrast and overflow |
 | [`scripts/build-viewer.py`](scripts/build-viewer.py) | Recalculates the scores and builds the results page |
 

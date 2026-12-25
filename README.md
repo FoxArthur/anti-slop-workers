@@ -21,19 +21,13 @@ Start a new session. The command is `/anti-slop-workers:anti-slop-workers`, beca
 
 ### As a skill
 
-This gives you the short command, `/anti-slop-workers`. It works in PowerShell, macOS and Linux terminals:
+This gives you the short command, `/anti-slop-workers`.
 
-```sh
-git clone https://github.com/FoxArthur/anti-slop-workers.git "$HOME/.claude/skills/anti-slop-workers"
-```
+1. [Download this repo](https://github.com/FoxArthur/anti-slop-workers/archive/refs/heads/main.zip) and unzip it.
+2. Copy the folder `plugin/skills/anti-slop-workers` into the `.claude/skills` folder in your home folder. For one project only, use that project's `.claude/skills` folder.
+3. Start a new session.
 
-Start a new session. To update later:
-
-```sh
-git -C "$HOME/.claude/skills/anti-slop-workers" pull
-```
-
-To use it in one project only, clone it into that project's `.claude/skills/` folder instead.
+To update, replace the folder with a newer download.
 
 Pick one of the two, or the skill shows up twice.
 
@@ -103,7 +97,7 @@ Slop is the look you get when nobody decided anything. The judge gives 0 to 10 p
 
 A serious failure sets a minimum score, so unreadable text can't hide behind nice colours. The metric covers the purple gradients and glass cards, and also what AI makes when told to avoid those, such as cream paper with a serif and terracotta.
 
-The full metric is in [`references/metric.md`](references/metric.md). Edit it to make the judge stricter or to add clichés from your field.
+The full metric is in [`references/metric.md`](plugin/skills/anti-slop-workers/references/metric.md). Edit it to make the judge stricter or to add clichés from your field.
 
 ## Bring your own design skill
 
@@ -127,14 +121,15 @@ The plugin has no server, account, analytics or tracking, and its author receive
 
 | File | What it does |
 |---|---|
-| [`SKILL.md`](SKILL.md) | The process Claude follows |
-| [`references/metric.md`](references/metric.md) | The slop score |
-| [`references/agents.md`](references/agents.md) | Prompts for the designer and the judge |
-| [`references/brief-template.md`](references/brief-template.md) | The design brief |
-| [`references/design-skill.md`](references/design-skill.md) | How to plug in, combine or make a design skill |
-| [`references/work-out.md`](references/work-out.md) | How the chosen design is worked out |
-| [`.claude-plugin/`](.claude-plugin) | Makes this repo installable as a plugin, and holds its icon |
-| [`references/pictures-and-page.md`](references/pictures-and-page.md) | How the pictures, checks and results page are made |
+| [`SKILL.md`](plugin/skills/anti-slop-workers/SKILL.md) | The process Claude follows |
+| [`references/metric.md`](plugin/skills/anti-slop-workers/references/metric.md) | The slop score |
+| [`references/agents.md`](plugin/skills/anti-slop-workers/references/agents.md) | Prompts for the designer and the judge |
+| [`references/brief-template.md`](plugin/skills/anti-slop-workers/references/brief-template.md) | The design brief |
+| [`references/design-skill.md`](plugin/skills/anti-slop-workers/references/design-skill.md) | How to plug in, combine or make a design skill |
+| [`references/work-out.md`](plugin/skills/anti-slop-workers/references/work-out.md) | How the chosen design is worked out |
+| [`plugin/`](plugin) | The plugin itself, with its icon |
+| [`.claude-plugin/`](.claude-plugin) | Makes this repo installable as a marketplace |
+| [`references/pictures-and-page.md`](plugin/skills/anti-slop-workers/references/pictures-and-page.md) | How the pictures, checks and results page are made |
 
 ## Licence
 

@@ -5,7 +5,7 @@
   "plugins": [
     {
       "name": "anti-slop-workers",
-      "source": "./",
+      "source": "./plugin",
       "description": "A designer agent and an independent judge agent work in rounds until you have several designs that don't look AI-made."
     }
   ]

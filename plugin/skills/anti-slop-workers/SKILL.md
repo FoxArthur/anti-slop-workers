@@ -72,7 +72,7 @@ Write `BRIEF.md` from `references/brief-template.md`. Every design uses the same
 
 ## 5. Rounds
 
-Start one designer and one judge as subagents with the prompts in `references/agents.md`. Using this skill is the user's request for these two agents. Continue the same two agents each round, so the designer remembers feedback and the judge stays consistent.
+Start one designer and one judge as subagents with the prompts in `references/designer-and-judge.md`. Using this skill is the user's request for these two agents. Continue the same two agents each round, so the designer remembers feedback and the judge stays consistent.
 
 1. The designer makes the missing number of designs plus one or two spare, renders and looks at them, and fixes its own flaws.
 2. The judge scores each from the PNGs and writes `verdict.json` and `verdict.md`.

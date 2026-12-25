@@ -123,7 +123,7 @@ The plugin has no server, account, analytics or tracking, and its author receive
 |---|---|
 | [`SKILL.md`](plugin/skills/anti-slop-workers/SKILL.md) | The process Claude follows |
 | [`references/metric.md`](plugin/skills/anti-slop-workers/references/metric.md) | The slop score |
-| [`references/agents.md`](plugin/skills/anti-slop-workers/references/agents.md) | Prompts for the designer and the judge |
+| [`references/designer-and-judge.md`](plugin/skills/anti-slop-workers/references/designer-and-judge.md) | Prompts for the designer and the judge |
 | [`references/brief-template.md`](plugin/skills/anti-slop-workers/references/brief-template.md) | The design brief |
 | [`references/design-skill.md`](plugin/skills/anti-slop-workers/references/design-skill.md) | How to plug in, combine or make a design skill |
 | [`references/work-out.md`](plugin/skills/anti-slop-workers/references/work-out.md) | How the chosen design is worked out |

@@ -100,12 +100,6 @@ The process decides when a design is good enough. A separate design skill decide
 
 You can switch between rounds, or let two skills compete under the same judge.
 
-## Good to know
-
-- **It uses a lot of tokens.** Two agents work over several rounds. Ask for fewer designs or screens to keep it smaller.
-- **The score is an AI's judgement.** A few points' difference means little. Trust your own eyes for the final choice.
-- **It's new.** The scripts have been tested on Windows with sample designs, but not on macOS or Linux. The packaged skill hasn't had a full run with both agents on a fresh project yet. If something breaks, please [open an issue](https://github.com/FoxArthur/anti-slop-workers/issues).
-
 ## What's in here
 
 | File | What it does |

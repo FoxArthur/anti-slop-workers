@@ -4,10 +4,10 @@ This skill ships no code. Do these three jobs with the tools you already have. I
 
 ## 1. Pictures
 
-For every screen in `project.json`, save `<screen id>.png` in the design's folder. Then save `sheet.png`: all screens of that design side by side on plain grey.
+For every screen in `project.json`, save a PNG picture in the design's folder, named after the screen id. Then save an overview picture named `sheet`, also a PNG: all screens of that design side by side on plain grey.
 
 - **How:** a browser tool that can set the page size and take screenshots, or the Chrome or Edge on the computer in headless mode with a new temporary profile. Delete that profile afterwards.
-- **Exact size:** the page must be laid out at the given width and height, at the given scale. Don't trust the size of the PNG: headless Chrome has a minimum window width of about 500 px, so a 412 px phone screen is laid out too wide and then cut off at the right. Set the size through the browser's developer protocol, or show the page in a frame of exactly that size. Test it once with a page that prints its own `innerWidth` and `innerHeight`.
+- **Exact size:** the page must be laid out at the given width and height, at the given scale. Don't trust the size of the picture file: headless Chrome has a minimum window width of about 500 px, so a 412 px phone screen is laid out too wide and then cut off at the right. Set the size through the browser's developer protocol, or show the page in a frame of exactly that size. Test it once with a page that prints its own `innerWidth` and `innerHeight`.
 - **`"height": "auto"`:** measure the whole page first, then capture all of it.
 - **Wait** until the page and its fonts have loaded.
 - **Offline:** designs may not load anything from the internet. Block it where you can, and report every remote address in the files.

@@ -54,7 +54,8 @@ Read `references/pictures-and-page.md` and decide how you will take the pictures
   project.json  METRIC.md  BRIEF.md  approved-designs.html
   reference/            the current design and other source pictures
   rounds/D01-name/      one folder per design
-    <screen id>.html + .png   sheet.png   design.json   idea.md   verdict.json   verdict.md
+    <screen id>.html   design.json   idea.md   verdict.json   verdict.md
+                        plus one picture per screen and the overview picture (the sheet)
   tools/                your own helpers, if you write any
 ```
 
@@ -75,13 +76,13 @@ Write `BRIEF.md` from `references/brief-template.md`. Every design uses the same
 Start one designer and one judge as subagents with the prompts in `references/designer-and-judge.md`. Using this skill is the user's request for these two agents. Continue the same two agents each round, so the designer remembers feedback and the judge stays consistent.
 
 1. The designer makes the missing number of designs plus one or two spare, renders and looks at them, and fixes its own flaws.
-2. The judge scores each from the PNGs and writes `verdict.json` and `verdict.md`.
+2. The judge scores each from the pictures and writes `verdict.json` and `verdict.md`.
 3. **Over the limit: scrapped.** Move it to `rounds/_scrapped/`. A fresh idea usually beats a rescue. Revise only when the idea is strong and the points were lost on finish.
 4. **Passed with a "must fix":** the designer fixes it and the judge scores the new pictures.
 5. Look at every sheet yourself. Check that the designs truly differ in layout, colour, type and shapes, and not only in palette. Too similar: keep the better one.
 6. Repeat until the target is reached. If two rounds in a row approve nothing, stop and look for the cause (brief too tight, metric off, designer stuck on one idea) and tell the user, rather than raising the limit quietly.
 
-No subagents available? Do both roles yourself, judge in a separate step from the PNGs only, and tell the user the judging was not independent.
+No subagents available? Do both roles yourself, judge in a separate step from the pictures only, and tell the user the judging was not independent.
 
 ## 6. Show them
 

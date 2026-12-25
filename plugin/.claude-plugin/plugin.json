@@ -1,7 +1,7 @@
 {
   "name": "anti-slop-workers",
   "displayName": "Anti-slop workers",
-  "version": "1.1.2",
+  "version": "1.1.3",
   "description": "A designer agent and an independent judge agent work in rounds until you have several designs that don't look AI-made. For websites, apps, posters, slides, logos and emails.",
   "icon": "./.claude-plugin/icon.png",
   "author": {

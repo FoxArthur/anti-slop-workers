@@ -34,4 +34,4 @@ Pictures: <the method chosen for this project>
 
 `design.json`: `{"name": "First steps", "group": "Round 1", "text": "One or two plain sentences for the owner."}`
 
-If the work can't be drawn in HTML or SVG (a native build, a 3D render, a generated picture), the designer delivers `<screen id>.png` files itself. Everything else stays the same.
+If the work can't be drawn in HTML or SVG (a native build, a 3D render, a generated picture), the designer delivers the screen pictures itself, as PNG files named after the screen id. Everything else stays the same.
